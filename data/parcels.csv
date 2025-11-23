@@ -1,0 +1,6 @@
+parcel_id,recipient,priority,hub_id,destination,weight_kg
+P001,John,EXPRESS,H1,DORM1,2.5
+P002,Mary,NORMAL,H1,PICKUP:KioskNova,1.2
+P003,Ana,NORMAL,H1,DORM2,3.0
+P004,Tom,EXPRESS,H2,DORM3,4.0
+P005,Liz,NORMAL,H2,PICKUP:LockerQuill,2.0

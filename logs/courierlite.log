@@ -1,0 +1,27 @@
+2025-11-21 09:06:06 INFO __main__ Loading data...
+2025-11-21 09:06:06 INFO courierlite.engine Loaded 2 hubs from data/hubs.csv
+2025-11-21 09:06:06 INFO courierlite.engine Loaded 3 riders from data/riders.csv
+2025-11-21 09:06:06 INFO courierlite.engine Loaded 5 parcels from data/parcels.csv
+2025-11-21 09:06:06 INFO courierlite.engine Created 3 default pickups
+2025-11-21 09:08:13 INFO __main__ Loading data...
+2025-11-21 09:08:13 INFO courierlite.engine Loaded 2 hubs from data/hubs.csv
+2025-11-21 09:08:13 INFO courierlite.engine Loaded 3 riders from data/riders.csv
+2025-11-21 09:08:13 INFO courierlite.engine Loaded 5 parcels from data/parcels.csv
+2025-11-21 09:08:13 INFO courierlite.engine Created 3 default pickups
+2025-11-21 09:08:51 INFO __main__ Loading data...
+2025-11-21 09:08:51 INFO courierlite.engine Loaded 2 hubs from data/hubs.csv
+2025-11-21 09:08:51 INFO courierlite.engine Loaded 3 riders from data/riders.csv
+2025-11-21 09:08:51 INFO courierlite.engine Loaded 5 parcels from data/parcels.csv
+2025-11-21 09:08:51 INFO courierlite.engine Created 3 default pickups
+2025-11-21 09:08:51 INFO courierlite.engine Assignment complete. Assigned to 5 riders, 0 unassigned parcels.
+2025-11-21 09:09:33 INFO __main__ Loading data...
+2025-11-21 09:09:33 INFO courierlite.engine Loaded 2 hubs from data/hubs.csv
+2025-11-21 09:09:33 INFO courierlite.engine Loaded 3 riders from data/riders.csv
+2025-11-21 09:09:33 INFO courierlite.engine Loaded 5 parcels from data/parcels.csv
+2025-11-21 09:09:33 INFO courierlite.engine Created 3 default pickups
+2025-11-21 09:09:33 INFO courierlite.engine Assignment complete. Assigned to 5 riders, 0 unassigned parcels.
+2025-11-21 09:19:54 INFO __main__ Loading data...
+2025-11-21 09:19:54 INFO courierlite.engine Loaded 2 hubs from data/hubs.csv
+2025-11-21 09:19:54 INFO courierlite.engine Loaded 3 riders from data/riders.csv
+2025-11-21 09:19:54 INFO courierlite.engine Loaded 5 parcels from data/parcels.csv
+2025-11-21 09:19:54 INFO courierlite.engine Created 3 default pickups

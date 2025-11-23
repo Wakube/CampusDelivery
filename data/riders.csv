@@ -1,0 +1,4 @@
+rider_id,name,max_load_kg,home_hub_id
+R01,Alice,10.0,H1
+R02,Bob,8.0,H1
+R03,Charlie,6.0,H2
